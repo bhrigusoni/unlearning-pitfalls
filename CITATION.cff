@@ -4,6 +4,7 @@ title: "Pitfalls in Measuring Robust Unlearning: A Controlled Re-test of Where-t
 authors:
   - family-names: Soni
     given-names: Bhrigu
+    orcid: "https://orcid.org/0009-0008-1386-8622"
   - family-names: Dadwhal
     given-names: Yogeshwar Singh
   - family-names: Datta
@@ -14,6 +15,7 @@ preferred-citation:
   authors:
     - family-names: Soni
       given-names: Bhrigu
+      orcid: "https://orcid.org/0009-0008-1386-8622"
     - family-names: Dadwhal
       given-names: Yogeshwar Singh
     - family-names: Datta
